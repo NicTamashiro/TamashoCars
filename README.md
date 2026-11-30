@@ -1,4 +1,16 @@
-# TamashoCars — CRM para Concessionária em Salesforce
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 120" width="600" height="120">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E63946"/><stop offset="1" stop-color="#B5121B"/></linearGradient></defs>
+  <g transform="translate(8,8) scale(0.866)">
+    <rect x="4" y="4" width="112" height="112" rx="26" fill="url(#g)"/>
+    <path d="M34 38 H92" stroke="#fff" stroke-width="13" stroke-linecap="round"/>
+    <path d="M63 38 V90" stroke="#fff" stroke-width="13" stroke-linecap="round"/>
+    <path d="M22 60 H44" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+    <path d="M28 72 H46" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+    <path d="M34 84 H48" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".35"/>
+  </g>
+  <text x="132" y="76" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="50" font-weight="bold" letter-spacing="-1" fill="#1D1D1F">Tamasho<tspan fill="#E63946">Cars</tspan></text>
+  <rect x="134" y="88" width="60" height="5" rx="2.5" fill="#E63946"/>
+</svg>
 
 Projeto de estudo e portfólio: uma implementação Salesforce para uma concessionária fictícia que vende carros **novos e seminovos** e aceita o **usado do cliente na troca**.
 
